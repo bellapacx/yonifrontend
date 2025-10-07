@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --color-mint-500: oklch(0.72 0.11 178);
+  --color-mint-400: oklch(0.75 0.12 178);
+  --color-mint-600: oklch(0.65 0.10 178);
+}
+
+/* Example usage */
+body {
+  background-color: var(--color-mint-500);
+  color: white;
+}
