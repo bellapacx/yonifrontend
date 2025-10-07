@@ -14,9 +14,8 @@ export default function StakePage({ params, searchParams }: PageProps) {
   const telegramId = searchParams?.user || "guest";
 
   return (
-   
     <WebSocketProvider stake={stake} telegramId={telegramId}>
-       <Header telegramId={telegramId} />x
+      <Header telegramId={telegramId} />
       <LobbyScreen />
     </WebSocketProvider>
   );
